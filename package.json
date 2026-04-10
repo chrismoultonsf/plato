@@ -30,7 +30,7 @@
     "test": "grunt test"
   },
   "devDependencies": {
-    "grunt": "~0.4.1",
+    "grunt": "~1.6.1",
     "grunt-casper": "~0.4.0",
     "grunt-contrib-jshint": "~0.10",
     "grunt-contrib-nodeunit": "^0.4.1",
@@ -51,7 +51,7 @@
     "fs-extra": "^0.3.2",
     "glob": "~4.4.1",
     "jshint": "~2.6.3",
-    "lodash": "^3.3.1",
+    "lodash": "^4.18.1",
     "posix-getopt": "~1.1.0",
     "complexity-report": "~0.10.3",
     "eslint": "^1.5.1"
